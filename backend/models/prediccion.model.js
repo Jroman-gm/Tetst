@@ -1,13 +1,13 @@
-import { schema, Model } from "mongoose"
+import { Schema, model } from "mongoose";
 
-const Esqueleto_de_tabla = Schema({
-  nombre = String,
+const Esqueleto_de_tabla = new Schema({
+  nombre: String,
   matricula: Number,
-  materias: String
+  materias: String,
   calificacion_por_materia: String,
   asistencia: Number,
   promedio: Number,
   Grado: Number
 });
 
-const Tabla = model("Tabla_de_predicción");
+export const Tabla = new model("Tabla_de_predicción", Esqueleto_de_tabla);

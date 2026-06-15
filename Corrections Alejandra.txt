@@ -1,0 +1,15 @@
+Corrections Alejandra:
+import { schema, Model } from "mongoose" -> Schema / model
+const Tabla = model("Tabla_de_predicción"); ->  / Esqueleto_de_Tabla / le agregue el export
+materias: String -> ,
+nombre = String, -> :
+import express from "express" -> ;
+app.use.cors(); -> app.use(cors());
+.catch((error) => console.log("No esta funcionando la BD")); -> le quite el ;
+import { tabla } from "../models/prediccion.model.js"; -> le cambie la variable ya que era Tabla
+tabla({ -> Tabla.create
+const test = () => console.log("Llamando el controlador en app") -> Agregue export
+import { Schema, Model } from "mongoose" -> Agregue ;
+agregue el test();
+mongoose(process.env.url_bd).then(() => console.log("Todo funciona bien en la BD")) ->agregue el .connect
+
